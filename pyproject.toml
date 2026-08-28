@@ -20,7 +20,7 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/freakmaxi/locking-center"
+Homepage = "https://github.com/freakmaxi/locking-center-client-python"
 
 [tool.setuptools]
 packages = ["lockingcenter"]
