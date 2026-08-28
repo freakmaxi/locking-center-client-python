@@ -11,7 +11,7 @@ Python 3.10 or newer, standard library only (no dependencies).
 ## Installation
 
 ```shell
-pip install ./clients/python          # from a checkout of the repository
+pip install lockingcenter
 ```
 
 ## Quick start
