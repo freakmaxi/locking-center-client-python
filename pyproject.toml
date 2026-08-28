@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lockingcenter"
+version = "1.0.0"
+description = "Python client for Locking-Center, a TCP mutex server that synchronizes access to shared resources between services"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+dependencies = []
+keywords = ["mutex", "lock", "distributed", "locking-center"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Operating System :: OS Independent",
+    "Topic :: System :: Distributed Computing",
+    "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://github.com/freakmaxi/locking-center"
+
+[tool.setuptools]
+packages = ["lockingcenter"]
+
+[tool.setuptools.package-data]
+lockingcenter = ["py.typed"]
